@@ -1,0 +1,11 @@
+*.pt
+*.mp4
+*.avi
+*.exe
+
+build/
+dist/
+outputs/
+__pycache__/
+
+*.pyc
