@@ -1,11 +1,3 @@
-"""
-AIE 501 - Sports Analytics using AI
-AI-based Analysis of Individual Sports Performance (Tennis)
-Author: [Your Name]
-Instructor: Dr. Ahmed Magdy
-Zewail City of Science and Technology
-"""
-
 import sys
 import os
 

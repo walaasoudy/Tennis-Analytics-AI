@@ -1,8 +1,3 @@
-"""
-GUI Module - Sports Analytics Application
-Provides a user-friendly interface for video analysis.
-"""
-
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 import threading
