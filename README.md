@@ -229,18 +229,6 @@ AIE501_Tennis_Analytics_Report.pdf
 
 ---
 
-## 👩‍💻 Author
-
-**Walaa Soudy**
-
-AI Engineer | Backend Developer | Computer Vision Enthusiast
-
-GitHub: https://github.com/walaasoudy
-
-LinkedIn: www.linkedin.com/in/walaa-soudy
-
----
-
 ## ⭐ Project Highlights
 
 ✅ YOLOv8-Based Detection  
